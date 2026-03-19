@@ -1,0 +1,24 @@
+# Node and project
+node_modules/
+dist/
+.cache/
+
+# Env files (don't commit your keys)
+.env
+.env.*
+
+# Vite / editor / OS files
+.vite/
+.vercel/
+.DS_Store
+.idea/
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Optional: local overrides
+local.env
